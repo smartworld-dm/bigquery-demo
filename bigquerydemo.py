@@ -1,3 +1,5 @@
+import utils.transport
+import utils.session
 from google.cloud import bigquery
 
 if __name__ == '__main__':
